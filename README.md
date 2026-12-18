@@ -1,43 +1,86 @@
-# NT
-## FiveM Developer
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:538bec&height=140&section=header&text=NT&fontColor=ffffff&fontSize=60&fontAlignY=35&desc=Software%20Developer&descAlignY=58&descSize=18" alt="NT header" />
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?color=538bec&size=35&center=true&vCenter=true&width=1000&lines=HELLO,+WELCOME+TO+NT;FiveM+Script+Development;Lua+%7C+JavaScript+%7C+vRP" alt="NT - FiveM Script Development" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&color=538BEC&size=26&center=true&vCenter=true&width=700&height=50&lines=Software+Developer;FiveM+Assets+%26+Visual+Effects;Scripts+%7C+NUI+%7C+Web;Always+building+something+new" alt="Software Developer - FiveM Assets & Visual Effects" />
 </div>
 
-### About
-- 🎮 Profile dedicated to FiveM projects
-- 🔧 Scripts built on the vRP framework
-- 💻 Client-side, server-side and NUI development
-- 🌎 Brazil
+---
 
-### Technical Skills
-<div><br>
-  <img align="center" alt="Lua" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/lua/lua-plain.svg">
-  <img align="center" alt="JavaScript" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg">
-  <img align="center" alt="HTML5" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS3" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg">
-  <img align="center" alt="MariaDB" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mariadb/mariadb-original.svg">
-  <img align="center" alt="Git" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg">
+### 👋 About me
+
+I'm a developer from Brazil 🇧🇷 who likes building things that people actually see and use.
+Most of my public work today is in **FiveM**, but I'm not a FiveM-only dev: I also work with **web front-end, back-end and automation**.
+
+- 🔥 **Right now:** creating **assets and visual effects for FiveM** (particles, powers, props and animations)
+- 🎮 **FiveM:** client/server scripts, NUI interfaces and full systems for **vRP (Creative)** servers
+- 🌐 **Beyond FiveM:** websites and interfaces, APIs with Node.js, Python scripts and tools
+- 🧠 **Focus:** performance, server-side security and polished visuals
+
+---
+
+### ✨ What I'm doing in FiveM
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🎆 Assets & Effects</b><br><br>
+      • Custom particle effects and powers<br>
+      • Impact, camera shake and sound design<br>
+      • 3D props and animations (Blender)<br>
+      • Textures and shader-style visuals
+    </td>
+    <td width="50%" valign="top">
+      <b>🛠️ Scripts & Systems</b><br><br>
+      • vRP scripts (client, server and NUI)<br>
+      • Tablet, phone, HUD and menu interfaces<br>
+      • Optimized resources (low resmon / ms)<br>
+      • Server-authoritative logic, protected against exploits
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🧰 Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=lua,js,ts,html,css,react,nodejs,python,mysql,blender,git,vscode&theme=dark&perline=12" alt="Tech stack" />
+</p>
+
+---
+
+### 📌 Featured projects
+
+| Project | Description |
+| --- | --- |
+| 🎮 [commands-nt](https://github.com/ntttdev/commands-nt) | Punishment system for vRP servers, with database persistence |
+| 🎆 FiveM effects | Effects and assets showcased on my [YouTube](https://www.youtube.com/@nation3713) |
+
+---
+
+### 📊 GitHub stats
+
+<div align="center">
+  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ntttdev&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=538bec&icon_color=538bec" />
+  <img height="170" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ntttdev&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=538bec" />
 </div>
 
-### GitHub Stats
-<div>
-  <a href="https://github.com/ntttdev">
-    <img height="180em" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ntttdev&show_icons=true&theme=holi&include_all_commits=true&hide_border=true&custom_title=My%20GitHub%20Stats"/>
-    <img height="180em" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ntttdev&layout=donut&langs_count=7&theme=holi&hide_border=true&custom_title=Most%20Used%20Languages"/>
-  </a>
+<div align="center">
+  <img height="170" alt="GitHub streak" src="https://streak-stats.demolab.com/?user=ntttdev&theme=tokyonight&hide_border=true&background=0d1117&ring=538bec&fire=538bec&currStreakLabel=538bec" />
 </div>
 
-### Featured Projects
-- 🎮 [commands-nt](https://github.com/ntttdev/commands-nt): punishment system for vRP servers, with database persistence
+---
 
-### Connect With Me
-<div>
+### 🤝 Connect with me
+
+<div align="center">
   <a href="https://www.youtube.com/@nation3713" target="_blank"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
 </div>
 
-#
+<br>
+
 <div align="center">
   <img src="https://raw.githubusercontent.com/ntttdev/ntttdev/output/snake.svg" alt="Snake animation" />
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:538bec,50:203a43,100:0f2027&height=100&section=footer" alt="footer" />
