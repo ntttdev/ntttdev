@@ -1,4 +1,4 @@
-<img width="100%" src="https://raw.githubusercontent.com/ntttdev/ntttdev/main/assets/header.svg" alt="NT RESOURCES header" />
+<img width="100%" src="https://raw.githubusercontent.com/ntttdev/ntttdev/main/assets/banner.svg" alt="NT RESOURCES header" />
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&color=538BEC&size=26&center=true&vCenter=true&width=700&height=50&lines=Software+Developer;FiveM+Assets+%26+Visual+Effects;Scripts+%7C+NUI+%7C+Web;Always+building+something+new" alt="Software Developer - FiveM Assets & Visual Effects" />
