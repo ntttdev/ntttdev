@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:538bec&height=140&section=header&text=NT&fontColor=ffffff&fontSize=60&fontAlignY=35&desc=Software%20Developer&descAlignY=58&descSize=18" alt="NT header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:538bec&height=200&section=header&text=NT%20RESOURCES&fontColor=ffffff&fontSize=55&fontAlignY=34&desc=Software%20Developer%20%7C%20FiveM%20Assets%20%26%20Effects&descAlignY=54&descSize=18&animation=fadeIn" alt="NT RESOURCES header" />
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&color=538BEC&size=26&center=true&vCenter=true&width=700&height=50&lines=Software+Developer;FiveM+Assets+%26+Visual+Effects;Scripts+%7C+NUI+%7C+Web;Always+building+something+new" alt="Software Developer - FiveM Assets & Visual Effects" />
@@ -8,11 +8,12 @@
 
 ### 👋 About me
 
-I'm a developer from Brazil 🇧🇷 who likes building things that people actually see and use.
+I'm a developer from Brazil 🇧🇷 with a degree in **Computer Engineering**, and I like building things that people actually see and use.
 Most of my public work today is in **FiveM**, but I'm not a FiveM-only dev: I also work with **web front-end, back-end and automation**.
 
+- 🎓 **Education:** Bachelor's degree in Computer Engineering
 - 🔥 **Right now:** creating **assets and visual effects for FiveM** (particles, powers, props and animations)
-- 🎮 **FiveM:** client/server scripts, NUI interfaces and full systems for **vRP (Creative)** servers
+- 🎮 **FiveM:** client/server scripts, NUI interfaces and full systems for **any framework**: vRP / Creative, QBCore, Qbox, ESX or standalone
 - 🌐 **Beyond FiveM:** websites and interfaces, APIs with Node.js, Python scripts and tools
 - 🧠 **Focus:** performance, server-side security and polished visuals
 
@@ -31,7 +32,7 @@ Most of my public work today is in **FiveM**, but I'm not a FiveM-only dev: I al
     </td>
     <td width="50%" valign="top">
       <b>🛠️ Scripts & Systems</b><br><br>
-      • vRP scripts (client, server and NUI)<br>
+      • Scripts for any framework (vRP, QBCore, Qbox, ESX, standalone)<br>
       • Tablet, phone, HUD and menu interfaces<br>
       • Optimized resources (low resmon / ms)<br>
       • Server-authoritative logic, protected against exploits
