@@ -1,17 +1,17 @@
-<img width="100%" src="https://raw.githubusercontent.com/ntttdev/ntttdev/main/assets/banner.svg" alt="NT RESOURCES header" />
+<img width="100%" src="https://raw.githubusercontent.com/ntttdev/ntttdev/main/assets/banner.svg" alt="NT DEV header" />
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&color=538BEC&size=26&center=true&vCenter=true&width=700&height=50&lines=Software+Developer;FiveM+Assets+%26+Visual+Effects;Scripts+%7C+NUI+%7C+Web;Always+building+something+new" alt="Software Developer - FiveM Assets & Visual Effects" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&color=538BEC&size=26&center=true&vCenter=true&width=700&height=40&lines=Software+Developer;FiveM+Assets+%26+Visual+Effects;Scripts+%7C+NUI+%7C+Web;Always+building+something+new" alt="Software Developer - FiveM Assets & Visual Effects" />
 </div>
 
 ---
 
 ### 👋 About me
 
-I'm a developer from Brazil 🇧🇷 with a degree in **Computer Engineering**, and I like building things that people actually see and use.
-Most of my public work today is in **FiveM**, but I'm not a FiveM-only dev: I also work with **web front-end, back-end and automation**.
+I'm a developer from Manaus, Brazil, with a degree in **Computer Engineering**, and I like building things that people actually see and use.
+I have **5+ years of experience in FiveM**, building scripts, assets and visual effects for servers, and I also work with **web front-end, back-end and automation**.
 
-- 🎓 **Education:** Bachelor's degree in Computer Engineering
+- 🏆 **Experience:** 5+ years developing for FiveM, as Lead Developer and CTO
 - 🔥 **Right now:** creating **assets and visual effects for FiveM** (particles, powers, props and animations)
 - 🎮 **FiveM:** client/server scripts, NUI interfaces and full systems for **any framework**: vRP / Creative, QBCore, Qbox, ESX or standalone
 - 🌐 **Beyond FiveM:** websites and interfaces, APIs with Node.js, Python scripts and tools
@@ -21,7 +21,7 @@ Most of my public work today is in **FiveM**, but I'm not a FiveM-only dev: I al
 
 ### ✨ What I'm doing in FiveM
 
-<table>
+<table align="center">
   <tr>
     <td width="50%" valign="top">
       <b>🎆 Assets & Effects</b><br><br>
@@ -86,22 +86,16 @@ Most of my public work today is in **FiveM**, but I'm not a FiveM-only dev: I al
   <img height="170" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ntttdev&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=538bec" />
 </div>
 
-<div align="center">
-  <img height="170" alt="GitHub streak" src="https://streak-stats.demolab.com/?user=ntttdev&theme=tokyonight&hide_border=true&background=0d1117&ring=538bec&fire=538bec&currStreakLabel=538bec" />
-</div>
-
 ---
 
-### 🤝 Connect with me
+### 🤝 Contact
 
 <div align="center">
+  <a href="mailto:ntttresources@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://discord.com/users/422276872282570752" target="_blank"><img alt="Discord" src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
   <a href="https://www.youtube.com/@nation3713" target="_blank"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
 </div>
 
 <br>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/ntttdev/ntttdev/output/snake.svg" alt="Snake animation" />
-</div>
 
 <img width="100%" src="https://raw.githubusercontent.com/ntttdev/ntttdev/main/assets/footer.svg" alt="footer" />
