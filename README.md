@@ -44,16 +44,21 @@ Most of my public work today is in **FiveM**, but I'm not a FiveM-only dev: I al
 
 ### 💼 Projects
 
-| Project | Role | Status |
-| --- | --- | --- |
-| **Nation Resources** | Developer & CTO | `🟢 Current` |
-| **Hype RP** | Developer | `🟢 Current` |
-| **Connect Hype** | Developer | `🟢 Current` |
-| **Just RP** | Lead Developer | `Completed` |
-| **Venice Oficial** | Lead Developer | `Completed` |
-| **Imersion Roleplay** | Lead Developer | `Completed` |
-| **Legado LCW** | Lead Developer | `Completed` |
-| **Quebrada RP** | Developer | `Completed` |
+<table align="center">
+  <thead>
+    <tr><th>Project</th><th>Role</th><th>Status</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><b>Nation Resources</b></td><td>Developer &amp; CTO</td><td align="center"><code>🟢 Current</code></td></tr>
+    <tr><td><b>Hype RP</b></td><td>Developer</td><td align="center"><code>🟢 Current</code></td></tr>
+    <tr><td><b>Connect Hype</b></td><td>Developer</td><td align="center"><code>🟢 Current</code></td></tr>
+    <tr><td><b>Just RP</b></td><td>Lead Developer</td><td align="center"><code>Completed</code></td></tr>
+    <tr><td><b>Venice Oficial</b></td><td>Lead Developer</td><td align="center"><code>Completed</code></td></tr>
+    <tr><td><b>Imersion Roleplay</b></td><td>Lead Developer</td><td align="center"><code>Completed</code></td></tr>
+    <tr><td><b>Legado LCW</b></td><td>Lead Developer</td><td align="center"><code>Completed</code></td></tr>
+    <tr><td><b>Quebrada RP</b></td><td>Developer</td><td align="center"><code>Completed</code></td></tr>
+  </tbody>
+</table>
 
 ---
 
