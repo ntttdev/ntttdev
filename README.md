@@ -78,9 +78,14 @@ I have **5+ years of experience in FiveM**, building scripts, assets and visual 
 
 ### 📌 Open source
 
-| Project | Description |
-| --- | --- |
-| 🎮 [commands-nt](https://github.com/ntttdev/commands-nt) | Punishment system for vRP servers, with database persistence |
+<table align="center">
+  <thead>
+    <tr><th>Project</th><th>Description</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>🎮 <a href="https://github.com/ntttdev/commands-nt"><b>commands-nt</b></a></td><td>Punishment system for vRP servers, with database persistence</td></tr>
+  </tbody>
+</table>
 
 ---
 
