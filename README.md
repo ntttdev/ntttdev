@@ -42,6 +42,21 @@ Most of my public work today is in **FiveM**, but I'm not a FiveM-only dev: I al
 
 ---
 
+### 💼 Projects
+
+| Project | Role | Status |
+| --- | --- | --- |
+| **Nation Resources** | Developer & CTO | `🟢 Current` |
+| **Hype RP** | Developer | `🟢 Current` |
+| **Connect Hype** | Developer | `🟢 Current` |
+| **Just RP** | Lead Developer | `Completed` |
+| **Venice Oficial** | Lead Developer | `Completed` |
+| **Imersion Roleplay** | Lead Developer | `Completed` |
+| **Legado LCW** | Lead Developer | `Completed` |
+| **Quebrada RP** | Developer | `Completed` |
+
+---
+
 ### 🧰 Tech stack
 
 <p align="center">
