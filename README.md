@@ -1,7 +1,7 @@
-<img width="100%" src="https://raw.githubusercontent.com/ntttdev/ntttdev/main/assets/banner.svg" alt="NT DEV header" />
+<img width="100%" src="https://raw.githubusercontent.com/ntttdev/ntttdev/main/assets/banner.svg" alt="NT Dev" />
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&color=538BEC&size=26&center=true&vCenter=true&width=700&height=40&lines=Software+Developer;5%2B+years+in+FiveM;FiveM+Assets+%26+Visual+Effects;Scripts+%7C+NUI+%7C+Web" alt="Software Developer - 5+ years in FiveM" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&color=4C82FF&size=26&center=true&vCenter=true&width=700&height=40&lines=Software+Developer;5%2B+years+in+FiveM;FiveM+Assets+%26+Visual+Effects;Scripts+%7C+NUI+%7C+Web" alt="Software Developer - 5+ years in FiveM" />
 </div>
 
 ---
@@ -24,6 +24,7 @@ I have **5+ years of experience in FiveM**, building scripts, assets and visual 
     <tr><th>Project</th><th>Role</th><th>Status</th></tr>
   </thead>
   <tbody>
+    <tr><td><b>NT Resources</b></td><td>Founder &amp; Developer</td><td align="center"><code>🟢 Current</code></td></tr>
     <tr><td><b>Nation Resources</b></td><td>Developer &amp; CTO</td><td align="center"><code>🟢 Current</code></td></tr>
     <tr><td><b>Hype RP</b></td><td>Developer</td><td align="center"><code>🟢 Current</code></td></tr>
     <tr><td><b>Connect Hype</b></td><td>Developer</td><td align="center"><code>🟢 Current</code></td></tr>
@@ -89,15 +90,6 @@ I have **5+ years of experience in FiveM**, building scripts, assets and visual 
 
 ---
 
-### 📊 GitHub stats
-
-<div align="center">
-  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ntttdev&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=538bec&icon_color=538bec" />
-  <img height="170" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ntttdev&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=538bec" />
-</div>
-
----
-
 ### 🤝 Contact
 
 <div align="center">
@@ -108,4 +100,4 @@ I have **5+ years of experience in FiveM**, building scripts, assets and visual 
 
 <br>
 
-<img width="100%" src="https://raw.githubusercontent.com/ntttdev/ntttdev/main/assets/footer.svg" alt="footer" />
+<img width="100%" src="https://raw.githubusercontent.com/ntttdev/ntttdev/main/assets/footer.svg" alt="NT" />
